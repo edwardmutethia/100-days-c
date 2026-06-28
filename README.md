@@ -1,19 +1,14 @@
-# 🚀 100 Days of C Programming Challenge
+# 100 Days of C Programming Challenge
 
 A structured roadmap from **C basics → pointers → memory management → DSA → system-level programming**.
 
-
-# 📘 PHASE 1 — C Fundamentals (Days 1–20)
-
----
-
-# Day 1 — Reverse a String
+## Day 1 — Reverse a String
 
 ## Problem
 
 Write a function that reverses a string **without using `strrev()`**.
 
-## Constraints
+### Constraints
 
 * String length ≤ 1000
 * Must use iteration or recursion
@@ -41,15 +36,13 @@ int main() {
 hello
 ```
 
-### Output
+## Output
 
 ```txt
 olleh
 ```
 
----
-
-# Day 2 — Palindrome Checker
+## Day 2 — Palindrome Checker
 
 ## Problem
 
